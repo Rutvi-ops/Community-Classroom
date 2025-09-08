@@ -1,1 +1,6 @@
 This is my names file
+Rutvi Mandla
+Aliza Kunal
+Mayuri Pardeshi
+:wq
+
